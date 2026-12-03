@@ -1,0 +1,324 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b16;
+    color: white;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10, 13, 27, 0.9);
+    backdrop-filter: blur(15px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #ff3158, #a855f7, #4388ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c4c7d4;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -7px;
+    left: 0;
+    background: linear-gradient(90deg, #ff3158, #a855f7);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* EXPLORE BUTTON */
+.login {
+    text-decoration: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #ff3158, #9b35ed);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(190, 50, 200, 0.25);
+}
+
+.login:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(190, 50, 200, 0.5);
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(90deg, #080b16 5%, rgba(8, 11, 22, 0.85) 45%, rgba(8, 11, 22, 0.2)),
+        linear-gradient(0deg, #080b16, transparent 50%),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff, #c5b5ff, #ff416c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #c0c2d0;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+/* HERO BUTTON */
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-weight: 600;
+    background: linear-gradient(110deg, #ff3158, #9b35ed);
+    box-shadow: 0 5px 25px rgba(190, 50, 200, 0.3);
+    transition: 0.4s;
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 35px rgba(190, 50, 200, 0.55);
+}
+
+/* MOVIES SECTION */
+.movies {
+    padding: 80px 8%;
+}
+
+.movies h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: 700;
+    position: relative;
+}
+
+.movies h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff3158, #a855f7);
+}
+
+/* MOVIE GRID */
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+    background: linear-gradient(145deg, #171b30, #101322);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    padding-bottom: 22px;
+    transition: 0.4s ease;
+    position: relative;
+}
+
+.movie-card:hover {
+    transform: translateY(-12px);
+    border-color: #a855f7;
+    box-shadow: 0 15px 40px rgba(130, 50, 220, 0.25);
+}
+
+/* MOVIE POSTER */
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s ease;
+}
+
+.movie-card:hover img {
+    transform: scale(1.06);
+}
+
+/* MOVIE TITLE */
+.movie-card h3 {
+    font-size: 19px;
+    margin: 18px 15px 8px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.movie-card p {
+    color: #b7b9ca;
+    font-size: 13px;
+    margin: 0 15px 20px;
+}
+
+/* TRAILER BUTTON */
+.movie-card a {
+    display: block;
+    width: fit-content;
+    margin: auto;
+    padding: 10px 22px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 25px;
+    border: 1px solid #a855f7;
+    transition: 0.3s ease;
+}
+
+.movie-card a:hover {
+    background: linear-gradient(100deg, #ff3158, #9639ed);
+    border-color: transparent;
+    box-shadow: 0 5px 20px rgba(168, 85, 247, 0.4);
+    transform: scale(1.07);
+}
+
+/* ABOUT SECTION */
+.about {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(120deg, #15152c, #24123c, #10172d);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    background: linear-gradient(90deg, #ff416c, #a855f7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.about p {
+    color: #c4c7d4;
+    font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #070912;
+    color: #85899d;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: center;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .movies {
+        padding: 55px 6%;
+    }
+
+    .movie-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .movie-card img {
+        height: 230px;
+    }
+
+    .movie-card h3 {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 420px) {
+    .movie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-card img {
+        height: 350px;
+    }
+}
